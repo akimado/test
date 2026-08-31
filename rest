@@ -1,1 +1,14 @@
+using System;
+using System.IO;
+using Text;
 
+namespace resort
+{
+  internal class Program
+  {
+    static void Main(string args[])
+    {
+      echo test;
+    }
+  }
+}
